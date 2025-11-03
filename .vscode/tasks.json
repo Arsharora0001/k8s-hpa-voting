@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Deploy Voting App",
+      "type": "shell",
+      "command": "./scripts/deploy.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Cleanup Voting App",
+      "type": "shell",
+      "command": "./scripts/cleanup.sh",
+      "problemMatcher": []
+    }
+  ]
+}
